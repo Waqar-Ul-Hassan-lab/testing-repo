@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Speedbite is a premium chocolate brand experience with rich storytelling, curated collections, and a modern shopping flow."
+    />
+    <title>Speedbite | Artisan Chocolate House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="app-shell">
+      <header class="site-header" id="top">
+        <div class="container header-grid">
+          <a class="brand" href="#hero" aria-label="Speedbite home">
+            <span class="brand-mark" aria-hidden="true">S</span>
+            <span class="brand-copy">
+              <strong>Speedbite</strong>
+              <small>artisan chocolate house</small>
+            </span>
+          </a>
+
+          <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="sr-only">Toggle navigation</span>
+          </button>
+
+          <nav class="site-nav" id="siteNav" aria-label="Primary">
+            <a href="#story">Story</a>
+            <a href="#collections">Collections</a>
+            <a href="#experience">Experience</a>
+            <a href="#visit">Visit</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <div class="header-actions">
+            <button class="icon-button" id="wishlistButton" type="button" aria-label="Open wishlist">
+              <span aria-hidden="true">♡</span>
+              <span class="badge" id="wishlistCount">0</span>
+            </button>
+            <button class="icon-button cart-button" id="cartButton" type="button" aria-label="Open cart">
+              <span aria-hidden="true">🛍</span>
+              <span class="badge" id="cartCount">0</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main">
+        <!-- Hero section: premium opening statement and primary calls to action. -->
+        <section class="hero section" id="hero">
+          <div class="hero-background" aria-hidden="true"></div>
+          <div class="container hero-grid reveal">
+            <div class="hero-copy">
+              <p class="eyebrow">Limited harvest series</p>
+              <h1>Chocolate crafted with the pace of modern luxury.</h1>
+              <p class="lead">
+                Speedbite pairs single-origin cocoa, refined textures, and a dramatic visual identity to create a premium chocolate shopping experience that feels editorial, immersive, and unmistakably indulgent.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#collections">Explore collections</a>
+                <button class="button button-secondary" type="button" id="heroStoryButton">Discover the craft</button>
+              </div>
+              <ul class="hero-stats" aria-label="Speedbite highlights">
+                <li><strong>24</strong><span>signature pieces</span></li>
+                <li><strong>8</strong><span>origin stories</span></li>
+                <li><strong>48h</strong><span>freshness guarantee</span></li>
+              </ul>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+              <div class="hero-orb hero-orb-one"></div>
+              <div class="hero-orb hero-orb-two"></div>
+              <div class="hero-card floating-card card-one">
+                <span>Bean to bar</span>
+                <strong>Ethical sourcing</strong>
+              </div>
+              <div class="hero-card floating-card card-two">
+                <span>Signature drop</span>
+                <strong>Velvet truffle box</strong>
+              </div>
+              <div class="hero-card hero-product-frame">
+                <div class="product-plate">
+                  <div class="product-plate-inner">
+                    <span class="product-mark">SB</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Brand ticker: continuous motion strip for quick trust signals. -->
+        <section class="ticker" aria-label="Brand highlights">
+          <div class="ticker-track">
+            <span>Single-origin cacao</span>
+            <span>Small-batch roasting</span>
+            <span>Hand-finished collections</span>
+            <span>Gift-ready packaging</span>
+            <span>Local delivery available</span>
+            <span>Single-origin cacao</span>
+            <span>Small-batch roasting</span>
+            <span>Hand-finished collections</span>
+            <span>Gift-ready packaging</span>
+            <span>Local delivery available</span>
+          </div>
+        </section>
+
+        <!-- Story section: brand positioning and value pillars. -->
+        <section class="section story" id="story">
+          <div class="container reveal">
+            <div class="section-heading">
+              <p class="eyebrow">Our story</p>
+              <h2>Designed like a magazine spread, built like a storefront.</h2>
+              <p>
+                Speedbite is a conceptual chocolate house inspired by premium confectionery brands, blending storytelling, commerce, and sensory design into one long-form experience.
+              </p>
+            </div>
+
+            <div class="story-grid">
+              <article class="info-card">
+                <span class="info-index">01</span>
+                <h3>Origin-led sourcing</h3>
+                <p>Every bar begins with cacao selected for depth, balance, and a finish that lingers.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-index">02</span>
+                <h3>Editorial presentation</h3>
+                <p>Each collection is framed like a luxury launch with bold typography and tactile surfaces.</p>
+              </article>
+              <article class="info-card">
+                <span class="info-index">03</span>
+                <h3>Modern convenience</h3>
+                <p>Filtering, cart state, wishlist behavior, and forms keep the site feeling alive and practical.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Collections: searchable, sortable product showcase. -->
+        <section class="section collections" id="collections">
+          <div class="container reveal">
+            <div class="section-heading section-heading-row">
+              <div>
+                <p class="eyebrow">Collections</p>
+                <h2>Curated chocolates with a luxury retail rhythm.</h2>
+              </div>
+              <div class="collection-tools" aria-label="Collection tools">
+                <label class="search-field">
+                  <span class="sr-only">Search products</span>
+                  <input id="searchInput" type="search" placeholder="Search pralines, bars, truffles..." />
+                </label>
+                <select id="sortSelect" aria-label="Sort products">
+                  <option value="featured">Featured first</option>
+                  <option value="price-asc">Price low to high</option>
+                  <option value="price-desc">Price high to low</option>
+                  <option value="rating-desc">Top rated</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="category-strip" id="categoryStrip" aria-label="Product categories"></div>
+            <div class="product-grid" id="productGrid" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- Experience: supporting features and gift concierge entry point. -->
+        <section class="section experience" id="experience">
+          <div class="container reveal">
+            <div class="section-heading">
+              <p class="eyebrow">Experience</p>
+              <h2>Built for exploration, gifting, and repeat visits.</h2>
+            </div>
+            <div class="experience-grid">
+              <article class="experience-panel">
+                <h3>Pairing guide</h3>
+                <p>Discover curated matchups for coffee, dessert wine, and after-dinner tasting.</p>
+                <div class="pairing-tags">
+                  <span>Espresso</span><span>Red fruit</span><span>Champagne</span><span>Sea salt</span>
+                </div>
+              </article>
+              <article class="experience-panel accent-panel">
+                <h3>Gift concierge</h3>
+                <p>Build a polished gift box, save it to your wishlist, and revisit it later with local persistence.</p>
+                <button class="button button-primary" type="button" id="openGiftPicker">Build a gift box</button>
+              </article>
+              <article class="experience-panel">
+                <h3>Freshness promise</h3>
+                <p>Packaging, shipping, and temperature-aware care are highlighted throughout the browsing flow.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Social proof: testimonials and brand confidence. -->
+        <section class="section testimonial-section">
+          <div class="container reveal">
+            <div class="section-heading">
+              <p class="eyebrow">Reviews</p>
+              <h2>Proof points that feel premium, not noisy.</h2>
+            </div>
+            <div class="testimonial-grid" id="testimonialGrid"></div>
+          </div>
+        </section>
+
+        <!-- FAQ: common shopper questions and reassurance. -->
+        <section class="section faq-section">
+          <div class="container reveal">
+            <div class="section-heading">
+              <p class="eyebrow">FAQ</p>
+              <h2>Answers to the questions shoppers ask most.</h2>
+            </div>
+            <div class="faq-list" id="faqList"></div>
+          </div>
+        </section>
+
+        <!-- Visit: physical location discovery and store presentation. -->
+        <section class="section visit" id="visit">
+          <div class="container reveal visit-grid">
+            <div class="section-heading">
+              <p class="eyebrow">Visit</p>
+              <h2>Find the nearest Speedbite salon or pickup point.</h2>
+              <p>Store locations are rendered dynamically so the SPA behaves like a modern product landing experience.</p>
+            </div>
+            <div class="store-map-panel">
+              <div class="store-list" id="storeList"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact: newsletter signup and inquiry form. -->
+        <section class="section contact" id="contact">
+          <div class="container reveal contact-grid">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Join the tasting list.</h2>
+              <p>Use the newsletter form for updates, limited drops, and seasonal flavor launches.</p>
+            </div>
+            <form class="contact-form" id="contactForm" novalidate>
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" />
+              </label>
+              <label>
+                <span>Favorite flavor</span>
+                <select name="flavor">
+                  <option value="dark sea salt">Dark sea salt</option>
+                  <option value="hazelnut praline">Hazelnut praline</option>
+                  <option value="raspberry ganache">Raspberry ganache</option>
+                  <option value="single origin">Single origin</option>
+                </select>
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="4" placeholder="Tell us what you're looking for"></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Send inquiry</button>
+              <p class="form-status" id="formStatus" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div>
+            <strong>Speedbite</strong>
+            <p>Premium chocolate company concept built as a single-page experience.</p>
+          </div>
+          <p>Vanilla HTML, CSS, and JavaScript. Responsive, animated, and localStorage-powered.</p>
+        </div>
+      </footer>
+    </div>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+    <!-- Cart drawer: slide-out mini basket. -->
+    <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2>Your cart</h2>
+          <button class="icon-button" type="button" data-close-drawer aria-label="Close cart">✕</button>
+        </div>
+        <div class="drawer-content" id="cartItems"></div>
+        <div class="drawer-footer">
+          <div class="summary-row">
+            <span>Total</span>
+            <strong id="cartTotal">$0.00</strong>
+          </div>
+          <button class="button button-primary" type="button">Proceed to checkout</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Wishlist drawer: saved products and quick add actions. -->
+    <aside class="drawer wishlist-drawer" id="wishlistDrawer" aria-hidden="true" aria-label="Wishlist">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2>Your wishlist</h2>
+          <button class="icon-button" type="button" data-close-wishlist aria-label="Close wishlist">✕</button>
+        </div>
+        <div class="drawer-content" id="wishlistItems"></div>
+      </div>
+    </aside>
+
+    <!-- Product dialog: rich quick-view experience. -->
+    <dialog class="product-dialog" id="productDialog" aria-label="Product details">
+      <div class="dialog-inner">
+        <button class="icon-button dialog-close" type="button" id="closeProductDialog" aria-label="Close product details">✕</button>
+        <div id="productDialogContent"></div>
+      </div>
+    </dialog>
+
+    <!-- Gift builder dialog: curated box recommendations. -->
+    <dialog class="product-dialog gift-dialog" id="giftDialog" aria-label="Gift box builder">
+      <div class="dialog-inner">
+        <button class="icon-button dialog-close" type="button" id="closeGiftDialog" aria-label="Close gift builder">✕</button>
+        <div id="giftDialogContent"></div>
+      </div>
+    </dialog>
+
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
